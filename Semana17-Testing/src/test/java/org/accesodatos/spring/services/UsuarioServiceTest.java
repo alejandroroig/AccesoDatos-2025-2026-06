@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.mockito.Mockito.*;
 
-@ExtendWith(MockitoExtension.class) // Inicializa Mockito sin cargar Spring [cite: 557]
+@ExtendWith(MockitoExtension.class) // Inicializa Mockito sin cargar Spring
 class UsuarioServiceTest {
 
     @Mock // Crea un objeto simulado UsuarioRepository vacío
